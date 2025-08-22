@@ -1,0 +1,26 @@
+{
+  "name": "chat-app",
+  "version": "1.0.0",
+  "description": "socket.io chat app project",
+  "main": "index.js",
+  "type" : "module",
+  "scripts": {
+    "serve": "nodemon backend/server-starter.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "chat-app"
+  },
+  "keywords": [
+  ],
+  "author": "murillobazz",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.0",
+    "unique-names-generator": "^4.7.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
